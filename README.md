@@ -29,6 +29,29 @@ claude plugin marketplace add TubeLabHQ/youtube-research-skills
 claude plugin install youtube-research@tubelab
 ```
 
+## Update
+
+New TubeLab tools appear on their own, because the MCP is hosted. The skills are files on your machine, so they stay at the version you installed until you update them.
+
+Installed with `npx skills`:
+
+```bash
+npx skills update --discover
+```
+
+`--discover` also installs skills added to this repo since your install. Without it, only the skills you already have are updated.
+
+Installed as a Claude Code plugin:
+
+```bash
+claude plugin marketplace update tubelab
+claude plugin update youtube-research@tubelab
+```
+
+Then run `/reload-plugins` in an open session, or start a new one. To get updates without asking, run `/plugin`, open the **Marketplaces** tab, select `tubelab` and turn auto-update on. It is off by default for marketplaces added from the command line.
+
+Copied or uploaded by hand (Grok Build, Claude.ai, ChatGPT): pull this repo and copy or upload the skill folders again.
+
 ## Setup
 
 Connect the TubeLab MCP once in your client: `https://public-api.tubelab.net/mcp`
