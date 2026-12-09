@@ -16,6 +16,7 @@ Real outputs produced by an agent with the live TubeLab MCP, one folder per skil
 | reverse-engineer-channel | [2026-11-mrbeast.md](reverse-engineer-channel/2026-11-mrbeast.md) | @MrBeast, the formats, hooks and script layout that carry the channel |
 | reverse-engineer-niche | [2026-11-ai-side-hustles.html](reverse-engineer-niche/2026-11-ai-side-hustles.html), [2026-11-thekoerneroffice.html](reverse-engineer-niche/2026-11-thekoerneroffice.html) | AI side hustles and automation, with ideas for a new channel; @thekoerneroffice's competitors, with its gaps and ideas for the channel |
 | script-breakdown | [2026-11-alexhormozi.md](script-breakdown/2026-11-alexhormozi.md) | one @AlexHormozi video |
+| sponsor-finder | [2026-12-thekoerneroffice.md](sponsor-finder/2026-12-thekoerneroffice.md) | @thekoerneroffice, the brands to pitch |
 | sponsorship-prospecting | [2026-12-bookkeeping-app.md](sponsorship-prospecting/2026-12-bookkeeping-app.md) | an invoicing and bookkeeping app for US freelancers |
 | thumbnail-concepts | [2026-11-alexhormozi.md](thumbnail-concepts/2026-11-alexhormozi.md) | one @AlexHormozi video |
 | title-formulas | [2026-11-alexhormozi.md](title-formulas/2026-11-alexhormozi.md) | a service-business topic for @AlexHormozi |

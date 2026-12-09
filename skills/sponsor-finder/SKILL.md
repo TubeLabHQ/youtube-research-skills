@@ -12,7 +12,7 @@ metadata:
 
 ## Overview
 
-A short ranked list of brands a creator can pitch today, each with proof that it already pays channels like theirs. A brand that pays one channel usually pays its neighbours, but only near the size it already buys: proof on channels this size beats a big count. Affiliate programs take any size, so they are the easier first deal for a small channel.
+A short ranked list of brands a creator can pitch today, each with proof that it already pays channels like theirs. A brand pays channels near the size it already buys, so proof on channels this size beats a big count. Affiliate programs take any size, so they are the easier first deal for a small channel.
 
 Not for a brand choosing channels to sponsor (`sponsorship-prospecting`) or the whole revenue plan (`revenue-maxxing`).
 
@@ -21,10 +21,10 @@ Not for a brand choosing channels to sponsor (`sponsorship-prospecting`) or the 
 ## Workflow
 
 1. Clarify scope only if needed: the channel or the niche, any product the creator sells, and brands it refuses. Default to sponsors and affiliate programs.
-2. With a channel, search for it by handle: only a search hit carries its audience estimate and detected brands. Read its About and recent video descriptions: what it already recommends, sells and argues against. Note three to five recent videos a sponsor read could sit in.
+2. With a channel, search for it by its @handle alone: only a search hit carries its audience estimate and detected brands. Read its About and recent video descriptions: what it already recommends, sells and argues against. Note three to five recent videos a sponsor read could sit in.
 3. List the brands sponsoring channels like this one: its niche words, subscribers from about a third to three times its own, and its audience region and income where known. Drop the audience filters if the list comes back thin. List affiliate programs the same way. With no channel, use the niche words only, and keep no size band.
 4. The top brands can miss a relevant small one, so read four or five peers' recent descriptions too.
-5. For each brand worth pitching, open one or two of its example channels: their size, and a recent video with the sponsor read or link.
+5. For each brand worth pitching, open one or two of its example channels: their size, and a recent video with the sponsor read or link. Expect three searches and about 30 reads.
 6. Rule out brands that compete with the creator's product, that its videos argue against, or that appear only on channels far bigger than it. Brands it already works with are renewals, not pitches.
 7. Rank by fit with the audience and with what the channel already recommends, then by proof on channels this size, then by count. Tie each pitch to one of the creator's videos.
 8. Estimate an asking band per sponsored video from the channel's median views: 20 to 40 dollars per 1,000 views, unless the user gives a rate.
@@ -78,6 +78,6 @@ Paid per sale, not per video. The easiest first deal for a small channel.
 
 - Do not set a recency filter on the brand lists: on channels it keeps only those that started since then. Keep `classificationQuality` at `"neutral"` or above.
 - Do not read a count as market share, or a missing brand as absent. Counts are minimums from the channels checked so far.
-- Do not pitch a brand that competes with the creator's product or that its videos argue against. One off-message read costs more trust than it pays.
 - Do not lead with brands seen only on much bigger channels. Say what size they pay, and start with brands already paying channels this size.
 - Do not call an affiliate program a sponsor. It pays per sale, so label it.
+- Do not put the audience estimate in a pitch. The creator's own analytics are the fact.
