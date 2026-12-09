@@ -19,7 +19,8 @@ This repository is a set of Agent Skills for YouTube research on top of the Tube
 | Reverse engineer a niche, niche guidelines, what works and what flops in X, what to avoid, who are my competitors, how do I compare, competitive landscape, who is growing in my space | `reverse-engineer-niche` |
 | What do viewers ask or complain about, voice of audience, comments | `comment-mining` |
 | Script structure, beat sheet, hook of this video, script skeleton, how the top videos of a niche or channel are built | `script-breakdown` |
-| Monetization gaps for my channel, what to sell, how channels like mine make money, raise RPM, build a newsletter or products, who could sponsor my channel (the creator's side) | `revenue-maxxing` |
+| Monetization gaps for my channel, what to sell, how channels like mine make money, raise RPM, build a newsletter or products | `revenue-maxxing` |
+| Who could sponsor my channel, which brands should I pitch, who sponsors channels in this niche, affiliate programs for my channel (the creator's side) | `sponsor-finder` |
 | Which channels should we sponsor, creator prospect list for a product, match creators to a buyer (the brand's side) | `sponsorship-prospecting` |
 | Watch a niche, which channels broke out since last run, scheduled digest | `niche-watchlist` |
 | How do TubeLab tools work, which filter, credits, REST | `tubelab-mcp` |
@@ -37,7 +38,7 @@ The plugin ships six agents in `agents/`, one per role. Each loads the skills be
 | 📈 `trend-analyst` | `trend-report` |
 | 🎬 `script-analyst` | `script-breakdown` |
 | 🎨 `packaging-team` | `title-formulas`, then `thumbnail-concepts` for the chosen title |
-| 💰 `monetization-team` | `revenue-maxxing`; `sponsorship-prospecting` when the user is a brand choosing channels to sponsor |
+| 💰 `monetization-team` | `revenue-maxxing`; `sponsor-finder` when a creator asks which brands to pitch; `sponsorship-prospecting` when the user is a brand choosing channels to sponsor |
 
 ## Rules every skill follows
 
