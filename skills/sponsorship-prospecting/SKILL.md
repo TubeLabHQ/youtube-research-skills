@@ -19,7 +19,7 @@ A scored list of YouTube channels worth sponsoring for one product. A brand pays
 ## Workflow
 
 1. Clarify scope only if needed: the product, the buyer, and any budget.
-2. First list the brands that sponsor the buyer's topics, filtered to the buyer's region, age, gender and income tier. They show what sells to this audience, and their example channels are proven prospects. Run one channel search with the same filters, steady views and no made-for-kids channels. It finds prospects with no sponsor yet, and only its hits carry audience estimates; where one has none, write "no estimate" and judge fit from who the channel says it serves. Search outliers only if these leave fewer than 10 prospects. Skip the similar-channels search. Expect two or three searches.
+2. List the brands that sponsor the buyer's topics, filtered to the buyer's region, age, gender and income tier. They show what sells to this audience, and their example channels are proven prospects. Run one channel search with the same filters, steady views and no made-for-kids channels. It finds prospects with no sponsor yet, and only its hits carry audience estimates; where one has none, write "no estimate" and judge fit from who the channel says it serves. Search outliers only if these leave fewer than 10 prospects. Skip the similar-channels search. Expect two or three searches.
 3. Keep two pools. Channels that already take sponsors are proven. One tied to a competing product has little room left; say so. Channels with the right audience and no sponsor yet are cheaper and more open.
 4. Read each shortlisted channel: its median views (the last ten or so long videos, skipping any under a week old), upload rhythm, how steady its views are, its detected sponsors checked against two or three recent descriptions, and a public contact path from its description, links or recent videos. View the thumbnail of each video you feature, and say if one fails.
 5. Score each prospect from 1 to 5 on audience fit (counted double), topic fit, reach, steady views, sponsor room (none yet, some, or crowded), brand safety and contact path. Take quality class, the AI-made flag, ad status and lost-ads date from channel-search hits, or write "not checked". Rank by total. Drop any prospect whose audience is likely outside the buyer's country, whatever its total.
@@ -78,7 +78,7 @@ channel,url,subscribers,median_views,audience,sponsors_now,fit_score,contact
 
 ## Common Pitfalls
 
-- Do not search without `publishedAtFrom` and `classificationQuality` at `"neutral"` or above, or the results fill with low-effort videos.
+- Do not search without `classificationQuality` at `"neutral"` or above, or set `publishedAtFrom` on channels: that keeps only new ones.
 - Do not present audience fields as facts. They are estimates, so ask the creator for an analytics screenshot before paying.
 - Do not trust the language tag for the audience's country. It can call a Hindi or Urdu video English.
 - Do not list made-for-kids channels, dormant channels (no upload in about the last month), or channels whose views swing wildly.

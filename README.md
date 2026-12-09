@@ -59,7 +59,7 @@ Setup guides per client: [tubelab.net/docs/api/mcp-server](https://tubelab.net/d
 
 | Skill | Use it when you want to... | Output |
 |---|---|---|
-| [`niche-validator`](skills/niche-validator/) | Decide go or no-go on one niche, or compare a shortlist of up to three, with the Niche Analyzer scores and the agent's own read next to them; a new idea is scored on the two niches it draws on | Market Size, Unsaturated and Profitable scores, formula and own read, verdict, channels breaking in with newcomers and growth across a wider sample, formats, gaps, bending ideas, entry plan; a comparison table first for a shortlist |
+| [`niche-validator`](skills/niche-validator/) | Decide go or no-go on one niche, or compare a shortlist of up to three, from a sample of up to 100 channels per niche, with the Niche Analyzer scores as a cross-check; a new idea is judged on the two niches it draws on | Verdict; the niche in numbers: typical views, whether small and new channels win, growth and who drives it, pay and effort; channels breaking in; lost ads when notable; Market Size, Unsaturated and Profitable scores, formula and own read; formats, gaps, bending ideas, entry plan; a comparison table first for a shortlist |
 
 ### 📈 Trend analyst
 

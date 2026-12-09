@@ -41,7 +41,7 @@ The plugin ships six agents in `agents/`, one per role. Each loads the skills be
 
 ## Rules every skill follows
 
-1. Always set `publishedAtFrom` (tokens: `month`, `trimester`, `semester`, `year`). Widen one step at a time and say so. A lookup by handle is the exception: it takes no other filter.
+1. Always set `publishedAtFrom` (tokens: `month`, `trimester`, `semester`, `year`). Widen one step at a time and say so. A lookup by handle is the exception: it takes no other filter. The sponsor search and the niche analysis also leave it out, because on channels it keeps only those that started since then.
 2. Content Authenticity is never off: `classificationQuality` at `"neutral"` or above for niches, outliers, ideation and titles; `"positive"` for anything thumbnail-related. Never drop it to widen a thin result. `niche-watchlist`, `audit-channel-risk` and `reverse-engineer-niche` are the exceptions: the watchlist's saved search, the audit's similar channel searches and reverse-engineer-niche's two risk searches leave the filter out.
 3. Rank by `averageViewsRatio`, not raw views. Show both.
 4. Every finding carries its proof from a tool response: channel (handle) · video title verbatim · views · ratio · date. Invent nothing.
