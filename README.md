@@ -2,7 +2,7 @@
 
 Practical AI agent skills for YouTube research, powered by the [TubeLab MCP](https://tubelab.net/youtube-mcp).
 
-These skills help agents find niches that are working, bend a proven format into a new market, explain why a video broke out, write trend reports, generate ideas and titles for a channel, roast any channel, audit a channel's monetization risk, reverse engineer what works for a channel, research thumbnails, reverse engineer a niche or a channel's competitors into what works and what flops, mine comments and transcripts, audit monetization, find sponsors, build sponsor prospect lists for brands, and watch a niche over time.
+These skills help agents find niches that are working, bend a proven format into a new market, explain why a video broke out, write trend reports, generate ideas and titles for a channel, roast any channel, audit a channel's monetization risk, reverse engineer what works for a channel, research thumbnails, reverse engineer a niche or a channel's competitors into what works and what flops, mine comments and transcripts, audit monetization, find sponsors for a channel, find creators for a brand to sponsor, and watch a niche over time.
 
 Together they work like a full YouTube agency with six roles: a niche scout, a validator, a trend analyst, a script analyst, a packaging team and a monetization team. It runs on your machine or in your chat app, through your own agent and your own TubeLab account.
 
@@ -85,8 +85,8 @@ Setup guides per client: [tubelab.net/docs/api/mcp-server](https://tubelab.net/d
 | Skill | Use it when you want to... | Output |
 |---|---|---|
 | [`revenue-maxxing`](skills/revenue-maxxing/) | Raise what your channel earns (the creator's side): ad revenue, sponsors, buyer intent, a newsletter and your own products, scored against peers | HTML page with a stack score, each of the five layers with its proof, monetization method gaps with linked peer offers, the brands that sponsor channels like yours, and the moves in build order |
-| [`sponsor-finder`](skills/sponsor-finder/) | Find the brands to pitch for your channel (the creator's side), or who sponsors channels in a niche | Five brands to pitch, each with how many similar channels it pays, a linked sponsor read on a peer, why it fits and a pitch angle tied to one of your videos; affiliate programs apart; brands ruled out; an asking band and an opening line |
-| [`sponsorship-prospecting`](skills/sponsorship-prospecting/) | Find YouTube channels to sponsor for your product, matched to your buyer (the brand's side) | 10 to 15 scored prospects with audience, current sponsors and contact path; the best fits with an outreach angle and a cost band; a CSV |
+| [`find-sponsors`](skills/find-sponsors/) | Find sponsors for your channel (the creator's side): the brands already paying channels like yours and how to pitch each one. Also shows who sponsors a niche | Five brands to pitch, each with how many similar channels it pays, a linked sponsor read on a peer, why it fits and a pitch angle tied to one of your videos; affiliate programs apart; brands ruled out; an asking band and an opening line |
+| [`find-creators-to-sponsor`](skills/find-creators-to-sponsor/) | Find YouTube creators to sponsor for your product (the brand's side), matched to your buyer | 10 to 15 scored prospects with audience, current sponsors and contact path; the best fits with an outreach angle and a cost band; a CSV |
 
 ### 🧭 Channel strategist
 
@@ -128,7 +128,7 @@ The plugin also ships six agents, one per role. Each one is a thin wrapper: it l
 | 📈 `trend-analyst` | Pulls what is winning right now, with the hooks word for word | `trend-report` |
 | 🎬 `script-analyst` | Breaks the top videos down beat by beat | `script-breakdown` |
 | 🎨 `packaging-team` | Writes titles, then thumbnails for the chosen title, from what is already getting clicked | `title-formulas`, `thumbnail-concepts` |
-| 💰 `monetization-team` | Shows what channels like yours sell, which brands to pitch, or which channels a brand should sponsor | `revenue-maxxing`, `sponsor-finder`, `sponsorship-prospecting` |
+| 💰 `monetization-team` | Shows what channels like yours sell, which brands to pitch, or which channels a brand should sponsor | `revenue-maxxing`, `find-sponsors`, `find-creators-to-sponsor` |
 
 In Claude Code, call one by name, for example `@agent-youtube-research:niche-scout find me faceless niche ideas`. Other clients do not load these agent files. They use the same skills directly, and the reports are the same.
 
@@ -163,7 +163,7 @@ Thumbnail concepts for "How I Would Build a $10M Service Business (If I Had to S
 ```
 
 ```text
-Who could sponsor my channel? Find the brands already paying channels my size with my audience.
+Find sponsors for @mychannel. Which brands already pay channels my size with my audience, and how do I pitch them?
 ```
 
 ```text
@@ -175,7 +175,7 @@ Reverse engineer the AI side hustle niche. What works, what flops, and who can c
 ```
 
 ```text
-We sell an invoicing app to US freelancers. Which YouTube channels should we sponsor?
+We sell an invoicing app to US freelancers. Find us YouTube creators to sponsor.
 ```
 
 ## How the Skills Work Together
@@ -190,7 +190,7 @@ YouTube research agency
  ├─ 📈 trend analyst        trend-report
  ├─ 🎬 script analyst       script-breakdown
  ├─ 🎨 packaging team       title-formulas · thumbnail-concepts
- ├─ 💰 monetization team    revenue-maxxing · sponsor-finder · sponsorship-prospecting
+ ├─ 💰 monetization team    revenue-maxxing · find-sponsors · find-creators-to-sponsor
  ├─ 🧭 channel strategist   roast-channel · audit-channel-risk · reverse-engineer-channel · reverse-engineer-niche
  ├─ 💬 audience researcher  comment-mining
  └─ 💡 ideas                video-ideation

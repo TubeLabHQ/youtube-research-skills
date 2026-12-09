@@ -1,20 +1,20 @@
 ---
-name: sponsor-finder
-description: Use when the user wants to know which brands to pitch to sponsor their YouTube channel, or which brands sponsor channels in a niche. Requires the TubeLab MCP.
+name: find-sponsors
+description: Use when the user wants to find sponsors for their YouTube channel, with the brands already paying channels like theirs and a pitch for each, or who sponsors a niche. Requires the TubeLab MCP.
 license: MIT
 metadata:
   author: tubelab
-  version: "1.0"
+  version: "2.0"
   requires: tubelab-mcp
 ---
 
-# Sponsor Finder
+# Find Sponsors
 
 ## Overview
 
-A short ranked list of brands a creator can pitch today, each with proof that it already pays channels like theirs. A brand pays channels near the size it already buys, so proof on channels this size beats a big count. Affiliate programs take any size, so they are the easier first deal for a small channel.
+Sponsors a creator can pitch today: brands that already pay channels like theirs, each with proof and a pitch tied to one of their videos. A brand pays channels near the size it already buys, so proof on channels this size beats a big count. Affiliate programs take any size, so a small channel starts there.
 
-Not for a brand choosing channels to sponsor (`sponsorship-prospecting`) or the whole revenue plan (`revenue-maxxing`).
+Not for a brand choosing creators to sponsor (`find-creators-to-sponsor`) or the whole revenue plan (`revenue-maxxing`).
 
 **Without TubeLab:** no brand counts across similar channels, detected sponsors or audience estimates, so the list comes from reading descriptions one channel at a time.
 
@@ -32,7 +32,7 @@ Not for a brand choosing channels to sponsor (`sponsorship-prospecting`) or the 
 ## Output Format
 
 ```markdown
-# 🤝 Sponsor Finder: {channel or niche}
+# 🤝 Find Sponsors: {channel or niche}
 
 - **Pitch first:** {brand, and why in one sentence}
 - **Channel:** [{channel}]({url}) · {subscribers} · {median views} median views · audience mostly {region} and {income tier}, as an estimate
