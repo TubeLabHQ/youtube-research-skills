@@ -1,5 +1,5 @@
-# 🤝 Find Sponsors: Chris Koerner on The Koerner Office Podcast
-Run: 2026-12-09 · Live TubeLab MCP · `skills/find-sponsors/SKILL.md`.
+# 🤝 Sponsor Prospects: Chris Koerner on The Koerner Office Podcast
+Run: 2026-12-09 · Live TubeLab MCP · `skills/sponsor-prospecting/SKILL.md`.
 
 - **Pitch first:** HubSpot. It sells a CRM to small businesses, and it already pays a channel with the same median views as yours.
 - **Channel:** [Chris Koerner on The Koerner Office Podcast](https://www.youtube.com/@thekoerneroffice) · 746K subscribers · 79K median views · audience mostly Southern Asia and low income, as an estimate

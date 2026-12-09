@@ -1,5 +1,5 @@
 ---
-name: find-sponsors
+name: sponsor-prospecting
 description: Use when the user wants to find sponsors for their YouTube channel, with the brands already paying channels like theirs and a pitch for each, or who sponsors a niche. Requires the TubeLab MCP.
 license: MIT
 metadata:
@@ -8,13 +8,13 @@ metadata:
   requires: tubelab-mcp
 ---
 
-# Find Sponsors
+# Sponsor Prospecting
 
 ## Overview
 
-Sponsors a creator can pitch today: brands that already pay channels like theirs, each with proof and a pitch tied to one of their videos. A brand pays channels near the size it already buys, so proof on channels this size beats a big count. Affiliate programs take any size, so a small channel starts there.
+Sponsor prospects a creator can pitch today: brands that already pay channels like theirs, each with proof and a pitch tied to one of their videos. A brand pays channels near the size it already buys, so proof on channels this size beats a big count. Affiliate programs take any size, so a small channel starts there.
 
-Not for a brand choosing creators to sponsor (`find-creators-to-sponsor`) or the whole revenue plan (`revenue-maxxing`).
+Not for a brand choosing creators to sponsor (`creator-prospecting`) or the whole revenue plan (`revenue-maxxing`).
 
 **Without TubeLab:** no brand counts across similar channels, detected sponsors or audience estimates, so the list comes from reading descriptions one channel at a time.
 
@@ -32,7 +32,7 @@ Not for a brand choosing creators to sponsor (`find-creators-to-sponsor`) or the
 ## Output Format
 
 ```markdown
-# 🤝 Find Sponsors: {channel or niche}
+# 🤝 Sponsor Prospects: {channel or niche}
 
 - **Pitch first:** {brand, and why in one sentence}
 - **Channel:** [{channel}]({url}) · {subscribers} · {median views} median views · audience mostly {region} and {income tier}, as an estimate

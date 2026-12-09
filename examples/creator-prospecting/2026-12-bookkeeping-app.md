@@ -1,5 +1,5 @@
-# 🎯 Creators to Sponsor: Invoicing and bookkeeping app for US freelancers ($15/month)
-Run: 2026-12-09 · Live TubeLab MCP · `skills/find-creators-to-sponsor/SKILL.md`. Email addresses are replaced here with where to find them.
+# 🎯 Creator Prospects: Invoicing and bookkeeping app for US freelancers ($15/month)
+Run: 2026-12-09 · Live TubeLab MCP · `skills/creator-prospecting/SKILL.md`. Email addresses are replaced here with where to find them.
 
 - **Best fit:** [JulianneDoodles](https://www.youtube.com/@JulianneDoodles) is a self-employed US artist with the steadiest views on this list, and her audience is estimated at Northern America, 25 to 34, middle income.
 - **Buyer:** US freelancers and one-person businesses, aged 25 to 44, middle to upper-middle income. The search used Northern America audiences.

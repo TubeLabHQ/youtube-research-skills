@@ -1,5 +1,5 @@
 ---
-name: find-creators-to-sponsor
+name: creator-prospecting
 description: Use when the user wants to find YouTube creators to sponsor for a product or business, scored by how well their audience matches the buyer. Requires the TubeLab MCP.
 license: MIT
 metadata:
@@ -8,13 +8,13 @@ metadata:
   requires: tubelab-mcp
 ---
 
-# Find Creators to Sponsor
+# Creator Prospecting
 
 ## Overview
 
-A scored list of YouTube creators worth sponsoring for one product. A brand pays for views by the right people, not for subscribers. Judge reach by median views, and fit by how closely the audience's country, age, gender and income match the buyer.
+A scored prospect list of YouTube creators worth sponsoring for one product. A brand pays for views by the right people, not for subscribers. Judge reach by median views, and fit by how closely the audience's country, age, gender and income match the buyer.
 
-Not for a creator looking for sponsors (`find-sponsors`).
+Not for a creator looking for sponsors (`sponsor-prospecting`).
 
 **Without TubeLab:** no audience estimates, sponsor detection or steady-views filter. Lists rank by subscribers, which is how brands overpay.
 
@@ -30,7 +30,7 @@ Not for a creator looking for sponsors (`find-sponsors`).
 ## Output Format
 
 ```markdown
-# 🎯 Creators to Sponsor: {product}
+# 🎯 Creator Prospects: {product}
 
 - **Best fit:** {channel, and why in one sentence}
 - **Buyer:** {the audience searched for}
