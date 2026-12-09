@@ -4,7 +4,7 @@ description: Use when the user wants to know whether a YouTube niche, or a short
 license: MIT
 metadata:
   author: tubelab
-  version: "5.1"
+  version: "5.2"
   requires: tubelab-mcp
 ---
 
@@ -12,22 +12,22 @@ metadata:
 
 ## Overview
 
-One niche, one verdict: enter, enter with a twist, or stay out. A shortlist of up to three is compared first. The formula scores match TubeLab's Niche Analyzer. Your own scores set the verdict. The real test is whether new channels are breaking in.
+One niche, one verdict: enter, enter with a twist, or stay out. A shortlist of up to three is compared first. The formula scores match TubeLab's Niche Analyzer; your own set the verdict. The real test is whether new channels are breaking in.
 
-**Without TubeLab:** no RPM estimates, channel creation dates or lost-ads data, so Profitable and Breaking In become guesses.
+**Without TubeLab:** no RPM estimates, channel creation dates, lost-ads data or niche growth, so Profitable and Breaking In become guesses.
 
 ## Workflow
 
-1. Clarify scope only if needed. Name the niche in 2 to 3 words; for a channel, take it from its titles. Sample and score each shortlist niche the same way. For a new idea, do the same for the two existing niches it draws on, such as its topic and its format, and name both. Start with the last 3 months; widen one step at a time if thin.
+1. Clarify scope only if needed. Name the niche in 2 to 3 words; for a channel, take it from its titles. Sample and score each shortlist niche the same way. For a new idea, do the same for the two existing niches it draws on, such as its topic and its format. Start with the last 3 months; widen one step at a time if thin.
 2. Search videos for the niche from two angles, sorted by views with no ratio floor. Take the first 10 to 15 on-topic channels behind the top results, where most recent titles serve the niche's audience. Skip channels under 1,000 subscribers. Read each for its most-viewed video as returned, average views and subscribers. Add a known leader only if the searches missed it.
 3. Compute three scores from the sample. Leave out, and name, any channel whose views per subscriber exceed three times the sample's median, never one that is only big. If a read and a search hit disagree, trust the read. Round each score, cap it at 100, then band it.
    - Market Size: average each channel's most-viewed video, divide by 1,000,000, and multiply by 100.
    - Unsaturated: for each channel, divide average views by subscribers. Average those ratios, divide by 1.1, and multiply by 100.
    - Profitable: average the low RPM estimates from the search hits' channel data, divide by 7 dollars, and multiply by 100.
    - Bands: under 50 is weak 🔴, 50 to 70 is fair 🟡, and 71 or more is strong 🟢.
-4. For Breaking In, search once for young channels (joined in the last year, above 1K median views) in the niche with the best formula scores. Search once more for channels there that lost ads this year, and name any shared format. View the thumbnail of every video you feature, and say if one fails.
-5. Score all three yourself for this exact niche or idea. Say why wherever you differ from the formula.
-6. Name the formats behind the winners, by ratio on the same hits, what the leaders never cover, and two or three ideas that bend it.
+4. For Breaking In, search once for young channels (joined in the last year, above 1K median views) in the niche with the best formula scores. Analyze it once for newcomers, small channels and growth. Search once more for channels there that lost ads this year, and name any shared format. View the thumbnail of every video you feature, and say if one fails.
+5. Score all three yourself for this exact niche or idea.
+6. Name the winning formats, by ratio on the same hits, what the leaders never cover, and two or three ideas that bend it.
 
 ## Output Format
 
@@ -67,6 +67,8 @@ Revenue estimate, unreliable outside English-speaking audiences:
 | Revenue | {band} | {band} | {band} | {band} |
 
 ## 🚀 Breaking In
+- **Across {n} similar channels:** {newcomers' views per subscriber against established channels', and the share of small channels beating their size}
+- **Growth:** {whether the typical channel grew over the last 90 days, and who drives the recent views: newcomers or established, small or large}
 - [{channel}]({url}) · {age, subscribers, median views} · audience mostly {region} and {income tier}, as an estimate
 
 ## ⚠️ Lost Ads
@@ -105,7 +107,7 @@ Revenue estimate, unreliable outside English-speaking audiences:
 ## Common Pitfalls
 
 - Do not search without `publishedAtFrom` and `classificationQuality` at `"neutral"` or above, or the results fill with low-effort videos.
-- Do not call a niche open on big views alone. Ten established channels and no newcomer means it is closed.
+- Do not judge a niche by big views or many small channels. It is closed when newcomers are missing or get few views.
 - Do not count huge views with almost no likes as demand; they are usually paid.
 - Do not name a format from fewer than 3 outliers on different channels.
 - Do not judge fewer than 10 on-topic channels. Say what would settle it.

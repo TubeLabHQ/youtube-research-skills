@@ -43,7 +43,7 @@ Connect the TubeLab MCP once in your client: `https://public-api.tubelab.net/mcp
 - ChatGPT desktop app and Codex: skills live in the **Skills** sidebar and in `.agents/skills/` of a repo; Codex also installs them with `$skill-installer`.
 - Any chat client that cannot install skills: paste `skills/tubelab-mcp/SKILL.md` and then the skill you want into the chat. Every skill is one file, so this works as is.
 
-Setup guides per client: [tubelab.net/docs/api/mcp-server](https://tubelab.net/docs/api/mcp-server). The MCP is included from the Starter plan. Searches cost credits (channels 5, outliers 2, trending formats 1); channel, video, transcript and comment reads are free.
+Setup guides per client: [tubelab.net/docs/api/mcp-server](https://tubelab.net/docs/api/mcp-server). The MCP is included from the Starter plan. Searches and niche analyses cost credits (channels 5, sponsors 5, niche analysis 5, outliers 2, trending formats 1); channel, video, transcript and comment reads are free.
 
 ## Available Skills
 
@@ -59,7 +59,7 @@ Setup guides per client: [tubelab.net/docs/api/mcp-server](https://tubelab.net/d
 
 | Skill | Use it when you want to... | Output |
 |---|---|---|
-| [`niche-validator`](skills/niche-validator/) | Decide go or no-go on one niche, or compare a shortlist of up to three, with the Niche Analyzer scores and the agent's own read next to them; a new idea is scored on the two niches it draws on | Market Size, Unsaturated and Profitable scores, formula and own read, verdict, channels breaking in, formats, gaps, bending ideas, entry plan; a comparison table first for a shortlist |
+| [`niche-validator`](skills/niche-validator/) | Decide go or no-go on one niche, or compare a shortlist of up to three, with the Niche Analyzer scores and the agent's own read next to them; a new idea is scored on the two niches it draws on | Market Size, Unsaturated and Profitable scores, formula and own read, verdict, channels breaking in with newcomers and growth across a wider sample, formats, gaps, bending ideas, entry plan; a comparison table first for a shortlist |
 
 ### 📈 Trend analyst
 
@@ -85,7 +85,7 @@ Setup guides per client: [tubelab.net/docs/api/mcp-server](https://tubelab.net/d
 | Skill | Use it when you want to... | Output |
 |---|---|---|
 | [`revenue-maxxing`](skills/revenue-maxxing/) | Raise what your channel earns (the creator's side): ad revenue, sponsors, buyer intent, a newsletter and your own products, scored against peers | HTML page with a stack score, each of the five layers with its proof, monetization method gaps with linked peer offers, the brands that sponsor channels like yours, and the moves in build order |
-| [`sponsorship-prospecting`](skills/sponsorship-prospecting/) | Find YouTube channels to sponsor for your product, matched to your buyer (the brand's side) | 10 to 15 scored prospects with audience, current sponsors and contact path; the best fits with an outreach angle and a cost band; a CSV |
+| [`sponsorship-prospecting`](skills/sponsorship-prospecting/) | Find YouTube channels to sponsor for your product, matched to your buyer (the brand's side) | 10 to 15 scored prospects with audience, current sponsors and contact path; the best fits with an outreach angle and a cost band; the brands already sponsoring the buyer's topics; a CSV |
 
 ### 🧭 Channel strategist
 
@@ -205,7 +205,7 @@ The workflow skills lean on `tubelab-mcp` for tool costs, craft rules and quirks
 4. **Content Authenticity is never off.** General and above for niches, outliers, ideas and titles; High for anything thumbnail-related. Never relaxed to widen a thin result. The exceptions are `niche-watchlist`, whose saved search leaves it out, and `audit-channel-risk`, whose similar channel searches leave it out because the low-effort similar channels are the evidence.
 5. **Cited outputs.** Every finding carries channel · title verbatim · views · ratio · date. Everything cited is linked with a URL from tool data: videos, channels, moments, brands and products. A sponsor that was only heard links to the video moment. Nothing invented.
 6. **Estimates are estimates.** Revenue, RPM and audience are model outputs, shown as labelled bands.
-7. **Credit-aware.** Searches cost credits, reads are free: go deep with free reads, never loop a paid search.
+7. **Credit-aware.** Searches and niche analyses cost credits, reads are free: go deep with free reads, never loop a paid search.
 8. **Public data only.** Everything comes from public YouTube pages via TubeLab.
 9. **Plain language.** Skills and reports use short, full sentences that anyone can follow on first read.
 
