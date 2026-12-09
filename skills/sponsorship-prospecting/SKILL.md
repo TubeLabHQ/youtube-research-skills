@@ -12,18 +12,18 @@ metadata:
 
 ## Overview
 
-A scored list of YouTube channels worth sponsoring for one product. A brand pays for views by the right people, not for subscribers. Judge reach by median views, and fit by how closely the audience's country, age, gender and income match the buyer.
+A scored list of YouTube channels worth sponsoring for one product. A brand pays for views by the right people, not for subscribers. So judge reach by median views, and fit by how closely the audience's country, age, gender and income match the buyer.
 
 **Without TubeLab:** no audience estimates, sponsor detection or steady-views filter. Lists rank by subscribers, which is how brands overpay.
 
 ## Workflow
 
 1. Clarify scope only if needed: the product, the buyer, and any budget.
-2. List the brands that sponsor the buyer's topics, filtered to the buyer's region, age, gender and income tier. They show what sells to this audience, and their example channels are proven prospects. Run one channel search with the same filters, steady views and no made-for-kids channels. It finds prospects with no sponsor yet, and only its hits carry audience estimates; where one has none, write "no estimate" and judge fit from who the channel says it serves. Search outliers only if these leave fewer than 10 prospects. Skip the similar-channels search. Expect two or three searches.
-3. Keep two pools. Channels that already take sponsors are proven. One tied to a competing product has little room left; say so. Channels with the right audience and no sponsor yet are cheaper and more open.
-4. Read each shortlisted channel: its median views (the last ten or so long videos, skipping any under a week old), upload rhythm, how steady its views are, its detected sponsors checked against two or three recent descriptions, and a public contact path from its description, links or recent videos. View the thumbnail of each video you feature, and say if one fails.
-5. Score each prospect from 1 to 5 on audience fit (counted double), topic fit, reach, steady views, sponsor room (none yet, some, or crowded), brand safety and contact path. Take quality class, the AI-made flag, ad status and lost-ads date from channel-search hits, or write "not checked". Rank by total. Drop any prospect whose audience is likely outside the buyer's country, whatever its total.
-6. Estimate a cost band per sponsored video from median views. Unless the user gives a rate, assume $20 to $40 per 1,000 median views, and note small channels often set a minimum fee above it.
+2. Start with outlier searches on the topics the buyer watches; they find most prospects. Limit one to channels that already take sponsors. Then run one channel search with the buyer's region, age, gender and income tier, steady views and no made-for-kids channels. Only channel-search hits carry audience estimates; where a prospect has none, write "no estimate" and judge fit from who the channel says it serves. Skip the similar-channels search. Expect three to five searches.
+3. Keep two pools. Channels that already take sponsors are proven, and their sponsors show what sells to this audience. One tied to a competing product has little room left; say so. Channels with the right audience and no sponsor yet are cheaper and more open.
+4. Read each shortlisted channel: its median views (the last ten long videos, skipping any under a week old), upload rhythm, how steady its views are, sponsor mentions in the descriptions of two or three recent videos, and a public contact path from its description, links or recent video descriptions. View the thumbnail of each video you feature, and say if one fails.
+5. Score each prospect from 1 to 5 on audience fit (counted double), topic fit, reach, steady views, sponsor room (none yet, some, or crowded), brand safety and contact path. Outlier hits carry only quality class and ad status; take the AI-made flag and lost-ads date from channel-search hits, or write "not checked". Rank by total. Drop any prospect whose audience is likely outside the buyer's country, whatever its total.
+6. Estimate a cost band per sponsored video from median views. Unless the user gives a rate, assume 20 to 40 dollars per 1,000 median views, and note small channels often set a minimum fee above it.
 
 ## Output Format
 
@@ -54,14 +54,6 @@ Median views come from each channel's last {n} long videos. Audience fields are 
 - **Outreach angle:** {one sentence the brand could open with, tied to a specific video}
 - **Estimated cost:** {band per sponsored video, labelled as an estimate}
 
-## 🏷️ Who Sponsors This Audience
-
-Counted on a sample of channels that best match the buyer's topics. Detection reads only a few videos per channel, so each count is a minimum.
-
-{Up to eight brands, the most channels first. Mark the product's competitors.}
-
-- [{brand}]({website, or the domain when there is none}) · on at least {n} sampled channels · {competitor, if it is one} · seen on [{channel}]({url}), [{channel}]({url})
-
 ## 📋 CSV
 
 ~~~csv
@@ -78,9 +70,9 @@ channel,url,subscribers,median_views,audience,sponsors_now,fit_score,contact
 
 ## Common Pitfalls
 
-- Do not search without `classificationQuality` at `"neutral"` or above, or set `publishedAtFrom` on channels: that keeps only new ones.
+- Do not search without `classificationQuality` at `"neutral"` or above, or set `publishedAtFrom` on the channel search: it keeps only new channels.
 - Do not present audience fields as facts. They are estimates, so ask the creator for an analytics screenshot before paying.
 - Do not trust the language tag for the audience's country. It can call a Hindi or Urdu video English.
 - Do not list made-for-kids channels, dormant channels (no upload in about the last month), or channels whose views swing wildly.
 - Do not publish private contact details. Use only what the channel shows publicly.
-- Do not trust detection alone. It misses sponsors, wrongly flags others, and unchecked channels show none.
+- Do not trust the sponsor flag alone. It misses some sponsors and flags others wrongly, so check the descriptions.

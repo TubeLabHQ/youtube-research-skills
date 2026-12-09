@@ -50,7 +50,7 @@ One niche, one verdict: enter, enter with a twist, or stay out. A shortlist of u
 - **Why {niche}:** {one sentence on why it is the strongest}
 
 ## 📈 The Niche in Numbers
-These figures describe the {n} channels analyzed, not the whole niche. "Channels" counts how many sit behind each figure; one or two is an anecdote.
+These figures describe the {n} channels analyzed, not the whole niche. They are picked by topic match, not size, so many are small. "Channels" counts how many sit behind each figure; one or two is an anecdote.
 
 | Question | Answer | Channels |
 |---|---|---:|
@@ -63,9 +63,10 @@ These figures describe the {n} channels analyzed, not the whole niche. "Channels
 | What does it pay? | RPM {band}, an estimate · {share} run ads · {share} sponsored · {share} lost ads this year | {n} |
 | What does it take? | {n} videos a month · {length} long · {share} faceless | {n} |
 
-- **Reading:** {healthy, carried by a few winners, big channels fading while the rest grow, or declining}, {why, in one sentence}
+- **Reading:** {from the two growth rows only: both up is healthy; niche up and typical channel flat or down is carried by a few winners; niche down and typical channel up is big channels fading while the rest grow; both down is declining}, {then who takes the recent views, in one sentence}
 
 ## 🚀 Breaking In
+{Newcomers from the sample, the most views a month first. Leave out any that are shrinking.}
 - [{channel}]({url}) · started {month year} · {subscribers} subscribers · {median views} median views · {views a month now, and the change}
 
 ## ⚠️ Lost Ads
@@ -112,7 +113,7 @@ Revenue estimate, unreliable outside English-speaking audiences:
 - **First titles:** {three titles}
 ```
 
-- Length: about 700 words, plus any shortlist. Three items per section.
+- Length: about 900 words, plus any shortlist. Three items per section.
 - Language: plain words and short, complete sentences. Nothing compressed.
 - Bullets: one fact each, under 25 words, except quotes and verbatim titles. No extra sections or bullets.
 - If it runs long, cut whole items, never proof.
