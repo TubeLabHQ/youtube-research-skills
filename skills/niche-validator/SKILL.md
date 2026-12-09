@@ -67,7 +67,7 @@ These figures describe the {n} channels analyzed, not the whole niche. They are 
 
 ## 🚀 Breaking In
 {Newcomers from the sample, the most views a month first. Leave out any that are shrinking.}
-- [{channel}]({url}) · started {month year} · {subscribers} subscribers · {median views} median views · {views a month now, and the change}
+- [{channel}]({url}) · started {month year} · {subscribers} subscribers · {median views} median views · {views a month now, and the change} · {"lost ads" with the month, if it did}
 
 ## ⚠️ Lost Ads
 {Only when step 6 ran. Otherwise leave this section out.}
