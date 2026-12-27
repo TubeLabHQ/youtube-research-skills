@@ -4,7 +4,7 @@
 
 Practical AI agent skills for YouTube research, powered by the [TubeLab MCP](https://tubelab.net/youtube-mcp).
 
-These skills help agents find niches that are working, bend a proven format into a new market, explain why a video broke out, write trend reports, generate ideas and titles for a channel, roast any channel, audit a channel's monetization risk, reverse engineer what works for a channel, research thumbnails, reverse engineer a niche or a channel's competitors into what works and what flops, mine comments and transcripts, audit monetization, find sponsors for a channel, find creators for a brand to sponsor, and watch a niche over time.
+These skills help agents find niches that are working, bend a proven format into a new market, explain why a video broke out, write trend reports, generate ideas and titles for a channel, build original ideas from winning videos, roast any channel, audit a channel's monetization risk, reverse engineer what works for a channel, research thumbnails, reverse engineer a niche or a channel's competitors into what works and what flops, mine comments and transcripts, audit monetization, find sponsors for a channel, find creators for a brand to sponsor, and watch a niche over time.
 
 Together they work like a full YouTube agency with six roles: a niche scout, a validator, a trend analyst, a script analyst, a packaging team and a monetization team. It runs on your machine or in your chat app, through your own agent and your own TubeLab account.
 
@@ -135,6 +135,7 @@ Setup guides per client: [tubelab.net/docs/api/mcp-server](https://tubelab.net/d
 | Skill | Use it when you want to... |
 |---|---|
 | [`video-ideation`](skills/video-ideation/) | Get ranked video ideas for one channel from three sources: its own winning formats, its niche and related niches, plus same-audience channels on request |
+| [`remarkable-ideas`](skills/remarkable-ideas/) | Build original ideas from winning videos with six moves, such as fusing two winners or flipping one, and cut the weak ones with six questions. Also tests your own ideas |
 
 ### 🔌 Data layer
 
@@ -175,6 +176,10 @@ Run the whole agency for me: find niches, validate the top three, then give me t
 
 ```text
 Trend report for @mychannel this month. Hooks word for word, and ideas I can make.
+```
+
+```text
+Give me remarkable ideas for @mychannel. Fuse or flip what is winning in my niche, and cut anything weak.
 ```
 
 ```text
@@ -220,7 +225,7 @@ YouTube research agency
  ├─ 💰 monetization team    revenue-maxxing · sponsor-prospecting · creator-prospecting
  ├─ 🧭 channel strategist   roast-channel · audit-channel-risk · reverse-engineer-channel · reverse-engineer-niche
  ├─ 💬 audience researcher  comment-mining
- └─ 💡 ideas                video-ideation
+ └─ 💡 ideas                video-ideation · remarkable-ideas
 ```
 
 The workflow skills lean on `tubelab-mcp` for tool costs, craft rules and quirks. The full parameter and REST reference lives at https://tubelab.net/docs/skill.md. Each workflow produces an artifact a creator can act on or a studio can hand to a client, not raw JSON.
