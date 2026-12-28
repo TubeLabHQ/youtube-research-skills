@@ -22,5 +22,6 @@ Real outputs produced by an agent with the live TubeLab MCP, one folder per skil
 | title-formulas | [2026-11-alexhormozi.md](title-formulas/2026-11-alexhormozi.md) | a service-business topic for @AlexHormozi |
 | trend-report | [2026-11-alexhormozi.md](trend-report/2026-11-alexhormozi.md) | @AlexHormozi |
 | video-ideation | [2026-11-alexhormozi.md](video-ideation/2026-11-alexhormozi.md) | @AlexHormozi |
+| remarkable-ideas | [2026-12-alexhormozi.md](remarkable-ideas/2026-12-alexhormozi.md) | @AlexHormozi |
 
 The watchlist digest shows a quiet run because its baseline was taken the same day.
