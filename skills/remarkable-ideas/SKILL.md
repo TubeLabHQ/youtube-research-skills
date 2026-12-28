@@ -20,7 +20,7 @@ A few video ideas worth talking about, built from what works in the niche now, t
 
 1. Clarify scope only if needed. Start from a channel, a niche, a winning video or the user's own ideas, which you test first and repair with the moves.
 2. Find what works in the niche now. With a channel, run `search_related_outliers` on its channel ID. Otherwise use `search_outliers`. Drop winners that are another kind of video, such as company stories when the niche gives advice. Prefer 3 times the channel's average or more, on channels under 100K subscribers. A topic winning on three channels is getting attention now. With a channel, also read its titles and its best and worst videos, and note what only it has.
-3. Study the five strongest. View each thumbnail and read each transcript. Note why it won. A strong point buried in a script can be an idea.
+3. View the thumbnails of the 20 strongest winners. Read the transcripts of the top ten. Note why each won. A strong point buried in a script can be an idea.
 4. Build about 12 candidates, each from at least one winner in the niche. Model its title on a niche winner's title, and rewrite it if it would look out of place on the channel. Name each one's main move:
    - **Repackage:** keep the idea, change the format.
    - **Fuse:** join parts of two or three winners.
