@@ -22,7 +22,7 @@ This repository is a set of Agent Skills for YouTube research on top of the Tube
 | Script structure, beat sheet, hook of this video, script skeleton, how the top videos of a niche or channel are built | `script-breakdown` |
 | Monetization gaps for my channel, what to sell, how channels like mine make money, raise RPM, build a newsletter or products | `revenue-maxxing` |
 | Find sponsors for my channel, who could sponsor me, which brands should I pitch, who sponsors channels in this niche, affiliate programs for my channel (the creator's side) | `sponsor-prospecting` |
-| Find creators to sponsor for our product, which channels should we sponsor, which channels do our competitors sponsor, creator prospect list, match creators to a buyer (the brand's side) | `creator-prospecting` |
+| Find creators to sponsor for our product, which channels should we sponsor, creator prospect list, match creators to a buyer (the brand's side) | `creator-prospecting` |
 | Watch a niche, which channels broke out since last run, scheduled digest | `niche-watchlist` |
 | How do TubeLab tools work, which filter, credits, REST | `tubelab-mcp` |
 
