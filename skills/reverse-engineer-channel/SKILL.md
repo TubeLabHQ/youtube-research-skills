@@ -4,7 +4,7 @@ description: Use when the user wants to reverse engineer a YouTube channel into 
 license: MIT
 metadata:
   author: tubelab
-  version: "6.4"
+  version: "6.5"
   requires: tubelab-mcp
 ---
 
@@ -38,6 +38,8 @@ One channel taken apart into formulas the user can reuse. A formula is a pattern
 - **Why it works:** {one sentence, with numbers}
 - **Sample:** the latest {n} long videos, from {month year} to {month year} · {n} thumbnails viewed · {n} openings and {n} full scripts read
 - **Shorts:** {how they do next to the long videos, or "none posted"}
+- **Has collaborated with, at least:** {from its search hit; drop this item if none are known}
+  - [{channel}]({url}) · {subscribers} {one line per channel, up to three}
 - **Start with:** {the one learning to act on this week}
 
 ## 📈 Outliers
@@ -118,6 +120,7 @@ A video beats its neighbours when it has more views than the median of the video
 | {product, merch, newsletter, course, membership, community, app, sponsor or affiliate: check each} | [{offer or brand}]({url}) | [{title}]({video or moment url}) · {in the description, or said in the video} |
 
 - **Audience and ads (estimates):** {age, gender, income tier, region} · AdSense {on or off} · RPM {band}
+- **Managed by:** {the network's name, and whether it is an MCN, a music label or a rights manager; drop this bullet when the search hit gives no name}
 - **Not found:** {the methods looked for and not seen}
 
 ## 🧠 Learnings

@@ -113,7 +113,7 @@ Setup guides per client: [tubelab.net/docs/api/mcp-server](https://tubelab.net/d
 |---|---|
 | [`revenue-maxxing`](skills/revenue-maxxing/) | Raise what your channel earns (the creator's side): ad revenue, sponsors, buyer intent, a newsletter and your own products, scored against peers |
 | [`sponsor-prospecting`](skills/sponsor-prospecting/) | Find sponsors for your channel (the creator's side): the brands already paying channels like yours and how to pitch each one. Also shows who sponsors a niche |
-| [`creator-prospecting`](skills/creator-prospecting/) | Find YouTube creators to sponsor for your product (the brand's side), matched to your buyer |
+| [`creator-prospecting`](skills/creator-prospecting/) | Find YouTube creators to sponsor for your product (the brand's side), matched to your buyer, including channels your competitors have sponsored |
 
 ### 🧭 Channel strategist
 

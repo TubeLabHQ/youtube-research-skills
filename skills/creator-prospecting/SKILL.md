@@ -4,7 +4,7 @@ description: Use when the user wants to find YouTube creators to sponsor for a p
 license: MIT
 metadata:
   author: tubelab
-  version: "6.0"
+  version: "6.1"
   requires: tubelab-mcp
 ---
 
@@ -21,9 +21,9 @@ Not for a creator looking for sponsors (`sponsor-prospecting`).
 ## Workflow
 
 1. Clarify scope only if needed: the product, the buyer, and any budget.
-2. Start with outlier searches on the topics the buyer watches; they find most prospects. Limit one to channels that already take sponsors. Then run one channel search with the buyer's region, age, gender and income tier, steady views and no made-for-kids channels. Only channel-search hits carry audience estimates; where a prospect has none, write "no estimate" and judge fit from who the channel says it serves. Skip the similar-channels search. Expect three to five searches.
-3. Keep two pools. Channels that already take sponsors are proven, and their sponsors show what sells to this audience. One tied to a competing product has little room left; say so. Channels with the right audience and no sponsor yet are cheaper and more open.
-4. Read each shortlisted channel: its median views (the last ten long videos, skipping any under a week old), upload rhythm, how steady its views are, sponsor mentions in the descriptions of two or three recent videos, and a public contact path from its About, links or video descriptions. View the thumbnail of each video you feature, and say if one fails.
+2. Start with outlier searches on the topics the buyer watches; they find most prospects. Limit one to channels that already take sponsors. Run one channel search with the buyer's region, age, gender and income tier, steady views and no made-for-kids channels. When competitors are named or evident, also search for on-topic channels they have sponsored. Only channel-search hits carry audience estimates; where a prospect has none, write "no estimate" and judge fit from who the channel says it serves. Skip the similar-channels search. Expect three to six searches.
+3. Keep two pools. Channels that already take sponsors are proven, and their sponsors show what sells to this audience. One tied to a competitor has little room left; say so. Channels with the right audience and no sponsor yet are cheaper and more open.
+4. Read each shortlisted channel: its median views (the last ten long videos, skipping any under a week old), upload rhythm, view steadiness, sponsor mentions in two or three recent descriptions, and a public contact path from its About, links or descriptions. View the thumbnail of each video you feature, and say if one fails.
 5. Score each prospect from 1 to 5 on audience fit (counted double), topic fit, reach, steady views, sponsor room (none yet, some, or crowded), brand safety and contact path. Outlier hits carry only quality class and ad status; take the AI-made flag and lost-ads date from channel-search hits, or write "not checked". Rank by total. Drop any prospect whose audience is likely outside the buyer's country, whatever its total.
 6. Estimate a cost band per sponsored video from median views. Unless the user gives a rate, assume 20 to 40 dollars per 1,000 views, and note small channels often set a minimum fee above it.
 
@@ -38,7 +38,7 @@ Not for a creator looking for sponsors (`sponsor-prospecting`).
 
 ## 🏆 Prospects
 
-Median views come from each channel's last {n} long videos. Audience fields are estimates.
+Median views come from each channel's last {n} long videos. Audience fields are estimates. {If you searched by competitor: "Channels {competitor} has sponsored come from the channels checked so far, so there may be more."}
 
 | Channel (link) | Subs | Median views | Audience (estimate) | Sponsors now (competitors marked) | Fit (total score) | Contact |
 |---|---:|---:|---|---|---:|---|
@@ -52,7 +52,8 @@ Median views come from each channel's last {n} long videos. Audience fields are 
 - **Why it fits:** {one sentence}
 - **Proof:** [{title}]({video url}) · {views, ratio, date}
 - **Brand safety:** {quality class, AI flag, ads status}
-- **Sponsors now:** {linked brands, or "none found"; say if one is a competitor of the product}
+- **Sponsors now:** {linked brands from recent videos, or "none found"; say if one is a competitor of the product}
+- **Managed by:** {the network's name, only when its type on the search hit is MCN, since the deal may go through it; otherwise drop this bullet}
 - **Outreach angle:** {one sentence the brand could open with, tied to a specific video}
 - **Estimated cost:** {band per sponsored video, labelled as an estimate}
 
@@ -72,9 +73,9 @@ channel,url,subscribers,median_views,audience,sponsors_now,fit_score,contact
 
 ## Common Pitfalls
 
-- Do not search without `classificationQuality` at `"neutral"` or above, or set `publishedAtFrom` on the channel search: it keeps only new channels.
-- Do not present audience estimates as facts. Ask the creator for an analytics screenshot before paying.
-- Do not trust the language tag for the audience's country. It can call a Hindi or Urdu video English.
+- Do not search without `classificationQuality` at `"neutral"` or above, or set `publishedAtFrom` on a channel search: it keeps only new channels.
+- Do not present audience estimates as facts. Ask for an analytics screenshot before paying.
+- Do not trust the language tag for the audience's country. It can call Hindi videos English.
 - Do not list made-for-kids channels, dormant channels (no upload in about a month), or channels whose views swing wildly.
 - Do not publish private contact details. Use only what the channel shows publicly.
-- Do not trust the sponsor flag alone. It misses some sponsors and flags others wrongly, so check the descriptions.
+- Do not trust sponsor data alone. It misses some, flags others wrongly and keeps past ones, so check recent descriptions.
