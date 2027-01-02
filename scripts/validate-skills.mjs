@@ -34,7 +34,16 @@ const only = process.argv.slice(2);
 const errors = [];
 const warnings = [];
 
+function unquote(value) {
+  if (/^".*"$/.test(value)) return value.slice(1, -1);
+  // YAML single-quoted scalars escape a quote by doubling it.
+  if (/^'.*'$/.test(value)) return value.slice(1, -1).replace(/''/g, "'");
+  return value;
+}
+
 function parseFrontmatter(text, file) {
+  // A file saved with CRLF (or old CR) line endings is the same frontmatter.
+  text = text.replace(/\r\n?/g, '\n');
   if (!text.startsWith('---\n')) {
     errors.push(`${file}: missing frontmatter (file must start with ---)`);
     return null;
@@ -59,7 +68,7 @@ function parseFrontmatter(text, file) {
     if (!raw.trim()) continue;
     const nested = raw.match(/^  ([A-Za-z0-9_-]+):\s*(.*)$/);
     if (nested && currentMap) {
-      currentMap[nested[1]] = nested[2].replace(/^"(.*)"$/, '$1');
+      currentMap[nested[1]] = unquote(nested[2]);
       continue;
     }
     const cont = raw.match(/^  (\S.*)$/);
@@ -78,7 +87,8 @@ function parseFrontmatter(text, file) {
     const value = top[2];
     if (!/^["'|>]/.test(value) && /: |:$| #|^[@`*&!%{[]/.test(value))
       errors.push(`${file}: frontmatter.${currentKey} needs quotes (an unquoted value with ": ", " #" or a leading YAML indicator breaks strict parsers)`);
-    if (value === '' || value === '|' || value === '>') {
+    // Block scalar headers may carry chomping and indent indicators: >-, |+, >2.
+    if (value === '' || /^[|>](?:[+-]\d*|\d+[+-]?)?$/.test(value)) {
       if (['metadata'].includes(currentKey)) {
         currentMap = {};
         fm[currentKey] = currentMap;
@@ -86,7 +96,7 @@ function parseFrontmatter(text, file) {
         buffer = [];
       }
     } else {
-      fm[currentKey] = value.replace(/^"(.*)"$/, '$1');
+      fm[currentKey] = unquote(value);
       currentKey = value === '' ? currentKey : null;
     }
   }
@@ -162,6 +172,12 @@ function validateSkill(name) {
 }
 
 const names = readdirSync(SKILLS_DIR).filter((n) => statSync(join(SKILLS_DIR, n)).isDirectory());
+// A mistyped name must fail loudly, not silently check fewer skills and exit 0.
+const unknown = only.filter((n) => !names.includes(n));
+if (unknown.length) {
+  for (const n of unknown) console.error(`error unknown skill "${n}" (no skills/${n} folder)`);
+  process.exit(1);
+}
 const selected = only.length ? names.filter((n) => only.includes(n)) : names;
 if (!selected.length) {
   console.error('no skills found');
